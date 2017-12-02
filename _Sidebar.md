@@ -1,5 +1,5 @@
-[[Home]]
+**[[Home]]**
 
-* Grupos de Trabajo
+* **Grupos de Trabajo**
   * [[Printer One: A Clone Wars Story]]
     * [[Cuaderno de Bitácora | Printer One: A Clone Wars Story: Cuaderno de Bitácora]]
