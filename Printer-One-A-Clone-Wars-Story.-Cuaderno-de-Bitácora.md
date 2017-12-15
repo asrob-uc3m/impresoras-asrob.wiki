@@ -1,4 +1,4 @@
-En esta página documentaremos de forma cronológica todo lo que vayamos haciendo en las reuniones de [[Grupo de trabajo | Printer One; A Clone Wars Story]].
+En esta página documentaremos de forma cronológica todo lo que vayamos haciendo en las reuniones de [[Grupo de trabajo | Printer One A Clone Wars Story]].
 
 Las intervenciones que se realicen fuera de dicho contexto también se documentarán aquí siguiendo el mismo orden, y se las etiquetará con el texto [intervencion]
 
