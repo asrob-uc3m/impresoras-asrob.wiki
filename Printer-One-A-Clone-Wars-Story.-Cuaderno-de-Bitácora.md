@@ -2,6 +2,8 @@ En esta página documentaremos de forma cronológica todo lo que vayamos haciend
 
 Las intervenciones que se realicen fuera de dicho contexto también se documentarán aquí siguiendo el mismo orden, y se las etiquetará con el texto [intervencion]
 
+***
+
 # 2017
 
 ## Diciembre de 2017
@@ -16,6 +18,8 @@ Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la
   * Lo más preocupante vino cuando se intentó mover los motores: al moverse, provocan una caída de potencia considerable en el resto de la impresora, y mientras están alimentados, la fuente de alimentación emite un ruido electrónico poco recomendable. Incluso, si se insiste mucho con el movimiento, la fuente acaba apagándose, probablemente que por seguridad.
   * Con la información de los dos últimos puntos, se plantea que nunca hemos evaluado la calidad de la electrónica de esta impresora: calidad de la RAMPS, calidad de los MOSFET  y calidad de los pololu, principalmente. Se sospecha que unos MOSFET de baja calidad pueden provocar un calentamiento lento e ineficiente del extrusor y que si alguno, de los pololu estuviera defectuoso podría interferir en el funcionamiento del resto de los componentes.
   * Dado que tenemos en el armario otra RAMPS nuevecita de BQ (tiene 4 pololu y hasta pantalla LCD), se plantea que podamos evaluar la posibilidad de sustituir la actual por esa y ver si cambia el comportamiento de la impresora. 
+
+___
 
 ## Noviembre de 2017
 
@@ -92,3 +96,98 @@ En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se ha sustituido la pieza del extrusor por una nueva que permite su fijación mediante tornillos.
   * Para acoplar correctamente la pieza se ha tenido que mecanizar los agujeros de sujección del motor para permitir que los engranajes queden juntos. De lo contrario hubieran sido necesarios nuevos engranajes.
   * Se ha continuado investigando cómo subir un Marlin a la placa, sin éxito.
+
+___
+
+## Octubre de 2017
+
+### 30 de octubre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_30_Dedalo_extruder_fan.jpg"></img>
+En la reunión de hoy (11:00 a 14:30 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se ha continuado investigando el encendido de la nueva fuente de alimentación, sin éxito: no se ha conseguido encender la cama caliente sin que salte el relé durante toda la reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-340501024)).
+  * Se han soldado y colocado los ventiladores de la electrónica ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/24#issuecomment-340456733)).
+* En Hija Resurrection:
+  * En el PC, se ha finalizado la configuración del Script de invitado, ahora copia en el escritorio un acceso directo a Repetier y también piezas de calibración ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-340499717 )).
+* En Dédalo, se ha continuado con su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-340467527)):
+  * Se han hecho pruebas encaminadas a actualizar la versión de Marlin, aunque sin éxito dado que da problemas al subir a la placa. El fichero Configuration.h se ha dejado en GitHub para continuar trabajando con él la próxima sesión.
+  * Al no poder modificar el Marlin, se ha hecho un backup de los ajustes válidos de la EEPROM para agilizar el proceso de modificación la próxima sesión.
+  * Se ha instalado el ventilador del extrusor.
+  * Se ha realizado una nueva prueba de impresión, mostrando los mismos problemas de desplaamientos del eje Y detectados hasta ahora.
+  * Finalmente, se ha intentado aumentar la corriente en los ejes para evitar la pérdida de pasos, pero se ha detectado que los Pololu ya estaban al máximo.
+
+### 24 de octubre de 2017
+En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Blacky tenems dos problemas referentes a la fuente de alimentación:
+  * Se ha probado, repitiendo e proceso del día 23, a dar una carga estática a la fuente de alimentación para evitar el supuesto standby de la fuente. Sin éxito. Pero ya vamos encaminados hacia la solución, porque comprendemos el sistema de standby de la fuente. Resulta que necesita estar unos segundos enchufada antes de estar lista para arrancar puentando el cable verde. Se valorará instalar un interruptor en el cable verde, para poder hacer el ciclo de arranque correctamente. Toda la información en  ([la issue33](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-337296051)).
+  * El relé se va de fiesta: el relé "oscila" cuando arrancas la cama desde frío. Manu se percató de que posiblement la fuente se estuviera reseteando en el momento que la cama se conecta, ya que no soporta el pico de tensión. En nuestra reunión se comprobó esto mismo, confirmado. La info, en su correspondiente ([la issue33](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-337296051)).
+* En Dédalo, se ha continuado su puesta a punto:
+  * Hemos cambiado los acoples elásticos en las varillas de Z, con éxito en las pruebas de movimiento de Z. 
+  * Hemos tensado las del eje Y porque la precisión no parecía ser adecuada. La posición de las capas no era consistente. Al tensar las correas hemos reducido este efecto pero causado otro problema que puede consistir en la pérdida de pasos por correas demasiado tensas. Investigaremos sobre ello pŕoximamente.
+
+### 23 de octubre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_23_Dedalo_print.jpg"></img>
+En la reunión de hoy (15:00 a 17:00 horas), hemos trabajado en lo siguiente:
+* En Blacky, se han continuado con las pruebas sobre el encendido de la fuente de alimentación, llegando a conclusiones bastante fiables ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-339020981)). Destacan los siguientes descubrimientos:
+  * Para encenderse, la fuente no necesita carga, sino puentearla tras un tiempo estando alimentada.
+  * Una vez encendida, le cuesta entregar toda la potencia. Seguramente tenga algún tipo de protección que hace que se apague súbitamente ante picos o escalones grandes en la demanda de corriente.
+* En Dédalo:
+  * Se ha calibrado la cama y se ha impreso las primeras piezas (ver imagen).
+  * Sin embargo, se han detectado algunos problemas mecánicos que introducen errores en el movimiento de los ejes y que es necesario ir resolviendo en las próximas reuniones ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-338821130)).
+
+### 17 de octubre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_17_Dedalo_x_belt_aligned.jpg"></img>
+En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se han realizado pruebas con la nueva fuente de alimentación para descubrir el motivo por el que le cuesta tanto encenderse, sin éxito ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-337296051)).
+* En Hija Resurrection:
+  * Se ha dado acceso a la impresora desde la cuenta de invitado gracias a [esta maravillosa idea](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-336702855), y se ha impreso la primera pieza ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-337238599)). Sin embargo esta impresión ha fallado por Thermal Runaway, relacionado con los problemas de potencia de la fuente de alimentación de la impresora.
+  * Se han realizado pruebas con la nueva fuente de alimentación antes de instalarla, ya que hace un ruido electrónico sospechoso. Aún no se ha determinado su origen ni su importancia, seguiremos buscando con más medios en la siguiente sesión.
+* En Dédalo, se ha continuado su puesta a punto:
+  * La pieza del extrusor se ha rotado para que la correa ya no roce con el motor (ver imagen). 
+  * Además, se ha retrasado el motor del eje X para que la correa quede perfectamente alineada (ver imagen).
+  * Finalmente se ha puesto en marcha y se ha probado el movimiento de los diferentes motores y el funcionamiento de los calentadores y termistores ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-337315236)).
+* También se realizaron nuevas pruebas con vapor de acetona, esta vez utilizando una servilleta impregnada pegada al techo del frasco, con muy buenos resultados ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/34)).
+
+### 10 de octubre de 2017 [intervencion]
+Durante la limpieza de la nave programada para hoy (15:00 a 21:00 horas), se ha trabajado con las impresoras en lo siguiente:
+* En Blacky:
+  * Se ha clonado el sistema operativo utilizando Clonezilla. La imagen obtenida se ha subido al Drive de ASROB y se ha enlazado desde el repo de impresoras ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/2#issuecomment-335925666)).
+
+* En Hija Resurrection:
+  * Durante la sesión se vio que Hija Resurrection era funcional con el PC de Blacky, por lo que la imagen creada se restauró en el PC de Hija Resurrection.
+  * Dado que al final restauramos todo el sistema del PC de Blacky, la cuenta guest ya tiene repetier totalmente funcional. Nos falta darle acceso a la cuenta al usb de la impresora hija a través del archivo rules, lo cual haremos en la próxima reunión.
+
+### 09 de octubre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_09_Dedalo_new_parts.jpg"></img>
+En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha continuado con la configuración del nuevo PC. Dado que usando el appimage de Repetier no estaba dando resultados, nos decidimos por reinstalarlo con la versión habitual. Se consiguió poner un ".sh" en el escritorio de la cuenta guest pero el acceso directo no acababa de funcionar como queríamos, así que el próximo día se pretende o terminar de apañar el sh o buscar otra solución.
+* En Blacky:
+  * Se ha intentado realizar la copia de seguridad del PC, aun sin éxito ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/2#issuecomment-335267142)).
+  * Se han impreso nuevas piezas para Dédalo, concretamente los anclajes y una nueva polea para la correa del eje X ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-336268129)).
+  * Se han impreso dos piezas estilo lego y se experimentó con acetona para comprobar si era posible rebajar la superficie hasta que encajaran perfectamente. Para ello bañamos a las piezas en acetona lo cual fue poco efectivo ya que se quedo atrapada en la pieza y acabo disolviéndose de mas. El proceso de vapor de acetona es mas recomendable para esto. También planteamos la idea de configurar un offset en cura o repetier, pero no tuvimos tiempo de probarlo.
+* En Dédalo:
+  * Se han montado las piezas impresas, obteniendo el resultado de la imagen contigua. Se ha detectado que el extrusor debería montarse en posición rotada para que la correa del eje X no roce con el motor del extrusor. ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-336417440)).
+  * Se ha detectado que las piezas impresas la sesión anterior no tienen las medidas correctas para los rodamientos, y se han localizado [otras equivalentes](https://www.thingiverse.com/thing:173339) de la medida correcta.
+
+### 03 de octubre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_03_LinkAcetona.jpg"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection, se ha comenzado a configurar el nuevo PC ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-333997779)).
+  * El nuevo PC es exactamente igual que el de Blacky: una torre Acer con 1GB de RAM DDR2, y un procesador Pentium D de doble núcleo a 3GHz.
+  * Venía con WinXP, procedente de las aulas de los autómatas industriales. Se ha intentado instalar [Lubuntu](https://help.ubuntu.com/community/Lubuntu/GetLubuntu) mediante un USB bootable pero no ha sido posible al no poder ejecutarlo durante el arranque.
+  * Finalmente, se ha optado por clonar el Disco Duro que tenía el PC de Blacky, utilizando para ello un tercer PC; con éxito.
+  * La versión clonada de Lubuntu es totalmente funcional salvo porque al intentar conectar con Hija Resurrection esto no ha sido posible. Por ello se ha optado por sustituir la antigua versión de Repetier por una más moderna, en formato AppImage. Actualmente estamos trabajando en su puesta a punto y ambos ordenadores (el antiguo y el nuevo) se encuentran sobre la mesa de Hija Resurrection.
+
+* En Blacky:
+  * Se ha utilizado su disco duro como origen en la clonación mencionada anteriormente.
+  * Tras la clonación, se ha comprobado que el funcionamiento del PC sigue siendo el mismo que antes. Se ha impreso con Blacky la primera [pieza](https://www.thingiverse.com/thing:181524/#files) del carro del eje X de Dédalo ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31)).
+
+* Además se ha dado la bienvenida a una nueva impresora: [Dédalo](http://asrob.uc3m.es/index.php/Clone_wars:Impresora_Dedalo) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/30)).
+  * Se ha comenzado a trabajar en las tareas de puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31)). Concretamente:
+    * Se sabe que dispone de una placa Sanguinololu de las primeras versiones.
+    * Se ha investigado la configuración del firmware que tiene actualmente en la placa.
+    * Se han comenzado los trabajos para sustituir el carro del eje X por uno más estable. Blacky ha impreso una de las [piezas necesarias](https://www.thingiverse.com/thing:181524/#files) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31)).
+
+* Finalmente, se han hecho pruebas con vapor de acetona sobre las piezas impresas el [14 de marzo](http://asrob.uc3m.es/index.php/Printer_One:_A_Clone_Wars_Story:_Cuaderno_de_Bitacora#14_de_marzo_de_2017) (ver imagen).
