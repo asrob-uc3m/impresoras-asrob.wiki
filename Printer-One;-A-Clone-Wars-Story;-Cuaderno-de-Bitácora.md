@@ -6,7 +6,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Diciembre de 2017
 
-### 1 de diciembre de 2017
+### 1 de diciembre de 2017 [intervencion]
 Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la próxima semana, [@Siotma](https://github.com/Siotma) se acercó un rato de 17:00 a  19:00:
 * En Hija Resurrection:
   * Se finalizó la instalación de la nueva fuente de alimentación de Hija Resurrection y con el objetivo de dejarla operativa ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/35#issuecomment-348684235)).
@@ -19,6 +19,6 @@ Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la
 
 ## Noviembre de 2017
 
-### 28 de noviembre de 2017 [intervencion]
+### 28 de noviembre de 2017
 <img align="right" width="200" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_28_Dedalo_flexible_web.jpg"><br>
 TODO
