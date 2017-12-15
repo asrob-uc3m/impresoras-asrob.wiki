@@ -191,3 +191,8 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
     * Se han comenzado los trabajos para sustituir el carro del eje X por uno más estable. Blacky ha impreso una de las [piezas necesarias](https://www.thingiverse.com/thing:181524/#files) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31)).
 
 * Finalmente, se han hecho pruebas con vapor de acetona sobre las piezas impresas el [14 de marzo](http://asrob.uc3m.es/index.php/Printer_One:_A_Clone_Wars_Story:_Cuaderno_de_Bitacora#14_de_marzo_de_2017) (ver imagen).
+
+___
+
+## Entradas anteriores
+Las entradas anteriores aún no han sido portadas desde el [antiguo cuaderno de Bitácora](http://asrob.uc3m.es/index.php/Printer_One:_A_Clone_Wars_Story:_Cuaderno_de_Bitacora), donde puedes consultarlas.
