@@ -24,7 +24,7 @@ ___
 ## Noviembre de 2017
 
 ### 28 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_28_Dedalo_flexible_web.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_28_Dedalo_flexible_web.jpg" alt="Dédalo ha impreso una pieza con forma de telaraña flexible, 28 de noviembre"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo, ya estamos cerca de terminar con su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31)):
   * Se han impreso cuatro piezas para facilitar el ajuste de la nivelación de la cama caliente ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-347659805)).
@@ -39,7 +39,7 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En los PCs de Hija Resurrection y Blacky se ha detectado que no es posible guardar nuevos perfiles de impresión. Esto es un problema de cara a realizar nuevos ajustes por lo que debe subsanarse ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/38)).
 
 ### 22 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_22_Heating_curves_blacky_new_power_supply.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_22_Heating_curves_blacky_new_power_supply.jpg" alt="Curvas de calentamiento de Blacky, 22 de noviembre"></img>
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo, se ha continuado con su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-346937941)):
   * Se ha colocado la varilla superior del soporte de filamento tras haberla cortado a medida.
@@ -51,7 +51,7 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Con la nueva fuente de alimentación, los problemas de encendido han desaparecido.
 
 ### 21 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_21_Working_on_Dedalo.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_21_Working_on_Dedalo.jpg" alt="Colocando el nuevo soporte de filamento para Dédalo, 21 de noviembre"></img>
 En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo, se ha continuado con su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-346937941)):
   * Se ha colocado el soporte para el filamento, para lo cual se ha tenido que desmontar una parte importante de la estructura de la impresora para añadir nuevas tuercas y arandelas que afiancen el sistema (ver imagen).
@@ -59,7 +59,7 @@ En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Finalmente se realizaron algunas pruebas de impresión sencillas.
 
 ### 15 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_15_Blacky_spool_holder_for_Dedalo.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_15_Blacky_spool_holder_for_Dedalo.jpg" alt="Soporte de filamento para Dédalo, 15 de noviembre"></img>
 En la reunión de hoy (16:00 a 20:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * La fuente de alimentación hoy ha funcionado correctamente y se han podido imprimir dos piezas para el soporte de filamento de Dédalo ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-344990311)) (ver imagen).
@@ -74,7 +74,7 @@ En la reunión de hoy (16:00 a 20:00 horas), hemos trabajado en lo siguiente:
 * Además, se ha hecho un nuevo backup de los PCs ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-344913565)).
 
 ### 13 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_13_Dedalo_CaliCat.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_13_Dedalo_CaliCat.jpg" alt="CaliCat de calibración de Dédalo, 13 de noviembre"></img>
 En la reunión de hoy (9:00 a 13:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo, se ha continuado su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-343892021)):
   * Se ha continuado investigando cómo subir un Marlin a la placa, o flashear un nuevo bootloader, sin éxito.
@@ -87,7 +87,7 @@ En la reunión de hoy (9:00 a 13:00 horas), hemos trabajado en lo siguiente:
 
 
 ### 09 de noviembre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_09_Dedalo_new_extruder.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_11_09_Dedalo_new_extruder.jpg" alt="Nuevo extrusor para Dédalo, 9 de noviembre"></img>
 En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Blacky, se ha continuado investigando el encendido de la nueva fuente de alimentación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-343455991)).
   * La prueba de encendido se ha realizado con éxito, incluso se ha podido imprimir una pieza de prueba.
@@ -102,7 +102,7 @@ ___
 ## Octubre de 2017
 
 ### 30 de octubre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_30_Dedalo_extruder_fan.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_30_Dedalo_extruder_fan.jpg" alt="Ventilador del extrusor para Dédalo, 30 de octubre"></img>
 En la reunión de hoy (11:00 a 14:30 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se ha continuado investigando el encendido de la nueva fuente de alimentación, sin éxito: no se ha conseguido encender la cama caliente sin que salte el relé durante toda la reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-340501024)).
@@ -126,7 +126,7 @@ En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Hemos tensado las del eje Y porque la precisión no parecía ser adecuada. La posición de las capas no era consistente. Al tensar las correas hemos reducido este efecto pero causado otro problema que puede consistir en la pérdida de pasos por correas demasiado tensas. Investigaremos sobre ello pŕoximamente.
 
 ### 23 de octubre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_23_Dedalo_print.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_23_Dedalo_print.jpg" alt="Impresión de Dédalo, 23 de octubre"></img>
 En la reunión de hoy (15:00 a 17:00 horas), hemos trabajado en lo siguiente:
 * En Blacky, se han continuado con las pruebas sobre el encendido de la fuente de alimentación, llegando a conclusiones bastante fiables ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-339020981)). Destacan los siguientes descubrimientos:
   * Para encenderse, la fuente no necesita carga, sino puentearla tras un tiempo estando alimentada.
@@ -136,7 +136,7 @@ En la reunión de hoy (15:00 a 17:00 horas), hemos trabajado en lo siguiente:
   * Sin embargo, se han detectado algunos problemas mecánicos que introducen errores en el movimiento de los ejes y que es necesario ir resolviendo en las próximas reuniones ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-338821130)).
 
 ### 17 de octubre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_17_Dedalo_x_belt_aligned.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_17_Dedalo_x_belt_aligned.jpg" alt="Correa del eje X alineada, 17 de octubre"></img>
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se han realizado pruebas con la nueva fuente de alimentación para descubrir el motivo por el que le cuesta tanto encenderse, sin éxito ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/33#issuecomment-337296051)).
@@ -159,7 +159,7 @@ Durante la limpieza de la nave programada para hoy (15:00 a 21:00 horas), se ha 
   * Dado que al final restauramos todo el sistema del PC de Blacky, la cuenta guest ya tiene repetier totalmente funcional. Nos falta darle acceso a la cuenta al usb de la impresora hija a través del archivo rules, lo cual haremos en la próxima reunión.
 
 ### 09 de octubre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_09_Dedalo_new_parts.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_09_Dedalo_new_parts.jpg" alt="Primeras piezas nuevas de Dédalo, 9 de octubre"></img>
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se ha continuado con la configuración del nuevo PC. Dado que usando el appimage de Repetier no estaba dando resultados, nos decidimos por reinstalarlo con la versión habitual. Se consiguió poner un ".sh" en el escritorio de la cuenta guest pero el acceso directo no acababa de funcionar como queríamos, así que el próximo día se pretende o terminar de apañar el sh o buscar otra solución.
@@ -172,7 +172,7 @@ En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
   * Se ha detectado que las piezas impresas la sesión anterior no tienen las medidas correctas para los rodamientos, y se han localizado [otras equivalentes](https://www.thingiverse.com/thing:173339) de la medida correcta.
 
 ### 03 de octubre de 2017
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_03_LinkAcetona.jpg"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_10_03_LinkAcetona.jpg" alt="Link suavizado con acetona,3 de octubre"></img>
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection, se ha comenzado a configurar el nuevo PC ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/3#issuecomment-333997779)).
   * El nuevo PC es exactamente igual que el de Blacky: una torre Acer con 1GB de RAM DDR2, y un procesador Pentium D de doble núcleo a 3GHz.
