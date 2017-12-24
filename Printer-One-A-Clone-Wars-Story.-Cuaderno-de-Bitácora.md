@@ -8,6 +8,20 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Diciembre de 2017
 
+### 14 de diciembre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_12_14_Blacky_new_LCD_controller.jpg" alt="Nueva controladora LCD para Blacky"></img>
+En la reunión de hoy (16:00 a 20:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se han impreso los soportes para la pantalla LCD, se ha probado correctamente su funcionamiento y se ha dejado instalada ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-351991068)).
+  * La colocación de pantallas planteaba un nuevo problema: los puertos USB de los PCs siguen dando corriente aunque los PCs se encuentren apagados, por ello, se ha recurrido a la modificación de los cables para convertirlos en Data-only, cortanto el hilo interno de alimentación. Los cables que han sido modificados de esta manera se encuentran correctamente identificados mediante unas pegatinas descriptivas ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-352077178)).
+* En Hija Resurection:
+  * Se ha practicado un orificio en el bloque calentador que para facilitar la sujección del termistor con un tornillo, prescindiendo del Kapton ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/35#issuecomment-351802353)).
+  * Se han realizado pruebas de impresión satisfactorias, que demuestran que la impresora funciona correctamente con la nueva fuente de alimentación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/35#issuecomment-351802353)).
+  * Durante las pruebas de impresión, se ha comprobado una gran estabilidad y rapidez en las curvas de temperatura, que demuestran tanto la suficiente potencia de la fuente de alimentación como la robustez del nuevo sistema de fijación del termistor.
+  * Se plantea dotar a Hija Resurrection de una pantalla lcd, por lo cual [@Siotma](https://github.com/Siotma) ha donado una tarjeta SD de 256MB.
+
+* Por último, se han conectado los PCs a internet mediante cables Ethernet, aprovechando las nuevas tomas instaladas en la nave ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/41#issuecomment-351804494)).
+
 ### 05 de diciembre de 2017
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
@@ -15,7 +29,7 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Tras comprobar que el funcionamiento de la fuente mejora al incluir una resistencia de carga en el raíl de 5V se ha instalado una resistencia de 10Ohm y se ha dejado por dentro.
 * En Blacky:
   * Se han hecho pruebas satisfactorias para añdirle una pantalla LCD ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40)).
-  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: reprap_discount_smart_controller
+  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: reprap_discount_smart_controller.
 
 * Se ha solucionado el problema de generación de nuevos perfiles en los PCs de Hija Resurrection y Blacky, y ya vuelve a ser posible generar nuevos perfiles ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/38#issuecomment-350052637)). Se ha aprovechado esto para añadir el perfil de Dédalo en los ordenadores.
 
