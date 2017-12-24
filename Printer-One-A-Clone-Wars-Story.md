@@ -20,4 +20,8 @@ En este grupo aprendemos cosas nuevas cada día.
 |<img width="80" src="https://telegram.org/img/t_logo.png"></img>|[Grupo de Telegram](https://t.me/joinchat/AvkhtkN_oz3a25D8l6ZtnA) **Para organizarnos, avisar cuando no podemos ir a las reuniones y decisiones técnicas.** <br> Úsalo también para contactar con nosotros si quieres unirte o tienes alguna duda.|
 |---|---|
 
+## Qué hacemos
+
+Llevamos un registro de todas nuestras reuniones en este [[Cuaderno de Bitácora | Printer One A Clone Wars Story. Cuaderno de Bitácora]].
+
 Más info en nuestra web: http://asrob-uc3m.github.io/workgroups/2017-05-28-printer-one.html
