@@ -12,7 +12,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_12_14_Blacky_new_LCD_controller.jpg" alt="Nueva controladora LCD para Blacky"></img>
 En la reunión de hoy (16:00 a 20:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
-  * Se han impreso los soportes para la pantalla LCD, se ha probado correctamente su funcionamiento y se ha dejado instalada ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-351991068)).
+  * Se han impreso los soportes para la pantalla LCD, se ha probado correctamente su funcionamiento y se ha dejado instalada ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-351991068)) (ver imagen).
   * La colocación de pantallas planteaba un nuevo problema: los puertos USB de los PCs siguen dando corriente aunque los PCs se encuentren apagados, por ello, se ha recurrido a la modificación de los cables para convertirlos en Data-only, cortanto el hilo interno de alimentación. Los cables que han sido modificados de esta manera se encuentran correctamente identificados mediante unas pegatinas descriptivas ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-352077178)).
 * En Hija Resurection:
   * Se ha practicado un orificio en el bloque calentador que para facilitar la sujección del termistor con un tornillo, prescindiendo del Kapton ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/35#issuecomment-351802353)).
