@@ -8,6 +8,19 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Diciembre de 2017
 
+### 05 de diciembre de 2017
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha finalizado la sustitución de la antigua fuente de alimentación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/35#issuecomment-349630642)).
+  * Tras comprobar que el funcionamiento de la fuente mejora al incluir una resistencia de carga en el raíl de 5V se ha instalado una resistencia de 10Ohm y se ha dejado por dentro.
+* En Blacky:
+  * Se han hecho pruebas satisfactorias para añdirle una pantalla LCD ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40)).
+  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: reprap_discount_smart_controller
+
+* Se ha solucionado el problema de generación de nuevos perfiles en los PCs de Hija Resurrection y Blacky, y ya vuelve a ser posible generar nuevos perfiles ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/38#issuecomment-350052637)). Se ha aprovechado esto para añadir el perfil de Dédalo en los ordenadores.
+
+* Por último, se ha modificado el sistema eléctrico de las impresoras, aprovechando las nuevas tomas de corriente instaladas en la nave ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/41#issuecomment-350504002)).
+
 ### 1 de diciembre de 2017 [intervencion]
 Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la próxima semana, [@Siotma](https://github.com/Siotma) se acercó un rato de 17:00 a  19:00:
 * En Hija Resurrection:
