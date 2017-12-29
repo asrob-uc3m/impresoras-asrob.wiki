@@ -8,6 +8,24 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Diciembre de 2017
 
+### 21 de diciembre de 2017
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_12_21_Hija_Resurection_new_LCD_controller.jpg" alt="Nueva controladora LCD para Hija Resurrection"></img>
+En la reunión de hoy (15:00 a 20:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha probado satisfactoriamente el funcionamiento de una nueva controladora LCD, imprimiendo tres piezas de forma autónoma (ver imagen) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-354126386)).
+  * Queda pendiente imprimir una carcasa para esta pantalla, hasta entonces, la guardaremos en el armario por seguridad. Una vez impresa se fijará a la estructura de la impresora.
+  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: `reprap_discount_full_graphic_smart_controller`.
+* En Blacky:
+  * Se han hecho nuevas pruebas de impresión satisfactorias desde la pantalla LCD.
+  * Las pruebas han validado su funcionamiento autónomo, por lo que se ha procedido a cambiar su ubicación, colocándola en la mesa de más a la derecha ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-353777971)).
+* En Dédalo:
+  * Se ha ubicado a Dédalo en la antigua posición de Blacky para poder ser utilizado desde el PC que anteriormente controlaba a Blacky. 
+  * También se han configurado en este PC los perfiles de impresión necesarios.
+  * Debido a que la impresora es actualmente completamente funcional, se ha dado por concluida su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/31#issuecomment-353386632)).
+  * Durante una de sus impresiones, se rompió la pieza de plástico que hace de polea del eje Y en la parte trasera de la impresora. Aunque se reparó correctamente con acetona, se debe tener en cuenta esto de cara a plantear la sustitución de la pieza por otra más robusta, sobre todo si se vuelve a romper.
+
+* En el momento de finalizar esta sesión, las tres impresoras son funcionales, lo que pone de manifiesto el trabajo realizado. [@GioSunrider](https://github.com/GioSunrider) realizó un video para celebrarlo: [(Link al Tweet del vídeo)](https://twitter.com/twitter/statuses/945422924386848769).
+
 ### 14 de diciembre de 2017
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2017_12_14_Blacky_new_LCD_controller.jpg" alt="Nueva controladora LCD para Blacky"></img>
 En la reunión de hoy (16:00 a 20:00 horas), hemos trabajado en lo siguiente:
@@ -29,7 +47,7 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Tras comprobar que el funcionamiento de la fuente mejora al incluir una resistencia de carga en el raíl de 5V se ha instalado una resistencia de 10Ohm y se ha dejado por dentro.
 * En Blacky:
   * Se han hecho pruebas satisfactorias para añdirle una pantalla LCD ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40)).
-  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: reprap_discount_smart_controller.
+  * Asimismo, se ha modificado el Marlin para dar soporte a la nueva pantalla: `reprap_discount_smart_controller`.
 
 * Se ha solucionado el problema de generación de nuevos perfiles en los PCs de Hija Resurrection y Blacky, y ya vuelve a ser posible generar nuevos perfiles ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/38#issuecomment-350052637)). Se ha aprovechado esto para añadir el perfil de Dédalo en los ordenadores.
 
