@@ -21,4 +21,6 @@ En este grupo aprendemos cosas nuevas cada día.
 
 Llevamos un registro de todas nuestras reuniones en este [[Cuaderno de Bitácora | Printer One A Clone Wars Story. Cuaderno de Bitácora]].
 
+## Únete
+
 Descubre cómo **unirte al grupo**, y más info en nuestra web: http://asrob-uc3m.github.io/workgroups/2017-05-28-printer-one.html
