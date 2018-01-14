@@ -3,6 +3,23 @@ En esta página documentaremos de forma cronológica todo lo que vayamos haciend
 Las intervenciones que se realicen fuera de dicho contexto también se documentarán aquí siguiendo el mismo orden, y se las etiquetará con el texto [intervencion]
 
 ***
+# 2018
+
+## Enero de 2018
+
+### 09 de enero de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_09_Hija_Resurrection_New_LCD_with_case_in_place.jpg" alt="Controladora colocada con carcasa"></img>
+En la reunión de hoy (15:00 a 19:30 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha colocado la controladora LCD mediante una carcasa impresa entre las tres impresoras (ver imagen) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-356906974)).
+  * La controladora instalada ha sido probada y funciona correctamente.
+  * De la carcasa, Hija Resurrection, ha impreso el pomo amarillo.
+  * Valorando la baja calidad de las impresiones de Hija Resurrection, se ha valorado iniciar una puesta a punto similar a la que se hizo con Dédalo, para analizar las causas y mejorar sus resultados ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42))
+* En Blacky:
+  * Se ha impreso la parte trasera de la carcasa de la controladora LCD de Hija Resurrection. Esta impresión se ha realizado en PLA Cobalto, de forma totalmente autónoma desde la tarjeta SD mediante la controladora LCD ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/36#issuecomment-356353222)).
+* En Dédalo:
+  * Se ha recibido la nueva pantalla LCD, aunque ha habido un error con el material recibido y el adaptador no es compatible con la Sanguinololu. Se retrasa su instalación hasta recibir un adaptador adecuado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-356327512))
+  * Se ha impreso el frontal de la carcasa de la controladora LCD de Hija Resurrection con PLA azul claro.
 
 # 2017
 
