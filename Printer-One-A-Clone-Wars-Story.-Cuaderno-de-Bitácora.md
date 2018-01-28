@@ -7,6 +7,30 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Enero de 2018
 
+### 23 de enero de 2018
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_23_Hija_Resurrection_X_idler_tensioner.jpg" alt="Tensor del eje X"></img>
+* En Hija Resurrection:
+  * Se comenzó la puesta a punto imprimiendo las piezas para el tensor del eje X (ver imagen).
+  * Se propusieron nuevas mejoras como una cadeneta porta cables o un nuevo extrusor ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-361102418)).
+* En Blacky:
+  * Se imprimieron piezas para el tensor del eje X de Hija Resurrection.
+* En Dédalo:
+  * Se bobinaron nuevos filamentos.
+
+### 19 de enero de 2018
+En la reunión de hoy (15:00 a 18:00 horas), hemos trabajado en lo siguiente:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_19_Polished_parts.jpg" alt="Pieza pulida"></img>
+* En Hija Resurrection:
+  * Se ha detectado que su imprecisión al imprimir es debida a la holgura que presenta el extrusor con respecto al eje X, se ha añadido un punto para tratar esto en la issue de su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42)).
+  * Se ha intercambiado la fuente de alimentación por la de Blacky.
+* En Blacky:
+  * Se ha comenzado la impresión de las primeras piezas para el tensor del eje X.
+  * Se ha intercambiado la fuente de alimentación por la de Hija Resurrection.
+* En Dédalo:
+  * Se han realizado pruebas de impresión, afectadas por el problema de pérdida de pasos del eje X.
+* Además, se han realizado pruebas de lijado de piezas con la dremel ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/43)) (ver imagen).
+
 ### 09 de enero de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_09_Hija_Resurrection_New_LCD_with_case_in_place.jpg" alt="Controladora colocada con carcasa"></img>
 En la reunión de hoy (15:00 a 19:30 horas), hemos trabajado en lo siguiente:
