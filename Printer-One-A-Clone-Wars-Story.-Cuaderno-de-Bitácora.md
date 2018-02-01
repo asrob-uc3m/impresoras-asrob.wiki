@@ -7,6 +7,14 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Enero de 2018
 
+### 24 de enero de 2018 [intervencion]
+Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la próxima semana, [@GioSunrider](https://github.com/GioSunrider) se acercó un rato de 10:00 a  13:00:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_24_Dedalo_Rodamiento_Eje_X.jpg" alt="Rodamiento del eje X"></img>
+* En Dedalo:
+  * Como medida provisional se decidio colocar dos arandelas de gran tamaño para que sujetaran la correa como se muestra en [#44](https://github.com/asrob-uc3m/impresoras-asrob/issues/44) Debido a que durante la ultima sesión, la pieza que se encontraba ahí se partió durante una de las impresiones.
+* En Hija Resurrection:
+  * Se informo de un atasco de extrusor, por lo que quedaba inhabilitada temporalmente hasta la próxima reunión.
+
 ### 23 de enero de 2018
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_23_Hija_Resurrection_X_idler_tensioner.jpg" alt="Tensor del eje X"></img>
