@@ -5,6 +5,44 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2018
 
+## Febrero de 2018
+
+### 15 de febrero de 2018
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_15_Hija_resurrection_X_tensioner.jpg" alt="Tensor del eje X"></img>
+* En Hija Resurrection:
+  * Se instaló el tensor del eje X ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-366448375)) (ver imagen).
+  * Se detectó un sonido extraño en el movimiento del eje X, parecido a un traqueteo. Se examinaron las distintas partes móviles sin encontrar el origen de este sonido. Debe investigarse en la próxima reunión.
+* En Dédalo:
+  * Se han hecho pruebas para determinar el alcance de los problemas por la quemadura de la placa, dando como resultado que ahora mismo es imposible conectar con la impresora, o comunicarse con ella por USB. Se intentará reprogramar utilizando el cable FTDI.
+* En Blacky:
+  * Se ha impreso la pieza principal del tensor del eje X instalado en Hija Resurrection. 
+  * Posteriormente, durante la impresión de otra pieza, ha ocurrido un atasco en la impresora. Dado que no es la primera vez, se propone estudiar el origen de este problema en la próxima reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-366551855)).
+
+### 08 de febrero de 2018
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_08_Blacky_new_extruder_body.jpg" alt="Cuerpo del nuevo extrusor"></img>
+* En Blacky:
+  * Se ha comenzado a imprimir el nuevo extrusor. La pieza se ha roto al extraerla de la cama caliente y ha habido que pegarla ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-364275595)) (ver imagen).
+* En Hija Resurrection:
+  * Se han ajustado los pasos/mm del extrusor a 1800 pasos/mm en el firmware y se ha reparado el cable del motor del extrusor ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-365026737)).
+* En Dédalo:
+  * Al conectar la nueva pantalla, se ha producido un fallo en el circuito de la placa Sanguinololu que ha dado como resultado la pérdida de un Pololu completamente quemado. Se debe analizar el alcance de la avería antes de continuar con su uso.
+* Además, se ha propuesto un nuevo grupo de trabajo para afinar los perfiles de impresión.
+
+### 01 de febrero de 2018
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_01_Hija_Resurrection_New_Extruder.jpg" alt="Nuevo extrusor"></img>
+* En Hija Resurrection:
+  * Se ha cambiado el extrusor que tenía (MK8) por uno tipo Gregs Wade ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-362639453)) (ver imagen).
+  * Las piezas del antiguo extrusor se han guardado en una bolsa hermética dentro del armario.
+  * Asimismo se actualizó el Marlin y se han subido los archivos de las piezas al [repositorio](https://github.com/asrob-uc3m/impresoras-asrob/tree/master/Hija%20Resurrection/Parts).
+  * Queda pendiente reparar un cable del motor del extrusor, que se ha roto en la última parte de la reunión.
+* Blacky:
+  * Se ha detectado que la pieza principal del extrusor está bastante rota, y se ha propuesto cambiar el extrusor por [otro modelo](https://www.thingiverse.com/thing:512338) ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issue-294706681)).
+* Dédalo:
+  * Han vuelto a aparecer los problemas de desplazamiento de capas en el eje X y se ha probado a bajar la aceleración de los movimientos de todos los ejes a un máximo de 1000mm/s2. Tras el cambio, se han realizado varias impresiones y no se ha vuelto a manifestar el fallo.
+
 ## Enero de 2018
 
 ### 24 de enero de 2018 [intervencion]
