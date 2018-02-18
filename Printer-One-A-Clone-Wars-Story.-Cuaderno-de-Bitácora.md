@@ -8,8 +8,8 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Febrero de 2018
 
 ### 15 de febrero de 2018
-En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_15_Hija_resurrection_X_tensioner.jpg" alt="Tensor del eje X"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se instaló el tensor del eje X ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-366448375)) (ver imagen).
   * Se detectó un sonido extraño en el movimiento del eje X, parecido a un traqueteo. Se examinaron las distintas partes móviles sin encontrar el origen de este sonido. Debe investigarse en la próxima reunión.
@@ -20,8 +20,8 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Posteriormente, durante la impresión de otra pieza, ha ocurrido un atasco en la impresora. Dado que no es la primera vez, se propone estudiar el origen de este problema en la próxima reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-366551855)).
 
 ### 08 de febrero de 2018
-En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_08_Blacky_new_extruder_body.jpg" alt="Cuerpo del nuevo extrusor"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se ha comenzado a imprimir el nuevo extrusor. La pieza se ha roto al extraerla de la cama caliente y ha habido que pegarla ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-364275595)) (ver imagen).
 * En Hija Resurrection:
@@ -31,8 +31,8 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * Además, se ha propuesto un nuevo grupo de trabajo para afinar los perfiles de impresión.
 
 ### 01 de febrero de 2018
-En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_01_Hija_Resurrection_New_Extruder.jpg" alt="Nuevo extrusor"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se ha cambiado el extrusor que tenía (MK8) por uno tipo Gregs Wade ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-362639453)) (ver imagen).
   * Las piezas del antiguo extrusor se han guardado en una bolsa hermética dentro del armario.
@@ -46,16 +46,16 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 ## Enero de 2018
 
 ### 24 de enero de 2018 [intervencion]
-Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la próxima semana, [@GioSunrider](https://github.com/GioSunrider) se acercó un rato de 10:00 a  13:00:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_24_Dedalo_Rodamiento_Eje_X.jpg" alt="Rodamiento del eje X"></img>
+Ante la posibilidad de necesitar las impresoras para formar nuevos operadores la próxima semana, [@GioSunrider](https://github.com/GioSunrider) se acercó un rato de 10:00 a  13:00:
 * En Dedalo:
   * Como medida provisional se decidio colocar dos arandelas de gran tamaño para que sujetaran la correa como se muestra en [#44](https://github.com/asrob-uc3m/impresoras-asrob/issues/44) Debido a que durante la ultima sesión, la pieza que se encontraba ahí se partió durante una de las impresiones.
 * En Hija Resurrection:
   * Se informo de un atasco de extrusor, por lo que quedaba inhabilitada temporalmente hasta la próxima reunión.
 
 ### 23 de enero de 2018
-En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_23_Hija_Resurrection_X_idler_tensioner.jpg" alt="Tensor del eje X"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se comenzó la puesta a punto imprimiendo las piezas para el tensor del eje X (ver imagen).
   * Se propusieron nuevas mejoras como una cadeneta porta cables o un nuevo extrusor ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-361102418)).
@@ -65,8 +65,8 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se bobinaron nuevos filamentos.
 
 ### 19 de enero de 2018
-En la reunión de hoy (15:00 a 18:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_01_19_Polished_parts.jpg" alt="Pieza pulida"></img>
+En la reunión de hoy (15:00 a 18:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se ha detectado que su imprecisión al imprimir es debida a la holgura que presenta el extrusor con respecto al eje X, se ha añadido un punto para tratar esto en la issue de su puesta a punto ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42)).
   * Se ha intercambiado la fuente de alimentación por la de Blacky.
