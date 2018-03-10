@@ -5,7 +5,50 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2018
 
+## Marzo de 2018
+
+8 de marzo de 2018
+En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se imprimieron correctamente distintas piezas como parte de la formación de nuevos operadores.
+* En Blacky:
+  * Se atascó durante la última semana, hoy se ha desatascado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/47#issuecomment-371644246)).
+  * Se ha identificado el problema del atasco y se ha solucionado, queda pendiente hacer pruebas para validar el resultado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/47#issuecomment-371645214)).
+* En Dédalo:
+  * Se ha investigado la manera de volver a ponerla en funcionamiento. Para ello se han hecho medidas de continuidad en la placa con el polímetro, sin hallar ninguna anomalía.
+  * Se ha insertado el microprocesador antiguo y se ha comprobado que la impresora conecta, y lee correctamente las temperaturas, aunque es incapaz de mover los motores.
+  * Se ha insertado un microprocesador nuevo, en el que ha sido imposible quemar el Bootloader. Una vez se ha desistido de quemar el bootloader, se ha flasheado el firmware utilizando el programador USBtinyISP de forma satisfactoria ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/46#issuecomment-372039503)). 
+  * Con el microprocesador nuevo, y el nuevo firmware, se conecta y se leen correctamente las temperaturas, pero sigue siendo imposible mover los motores ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/46#issuecomment-371642171)). 
+  * Se ha analizado la siguación para hallar el origen del problema. Seguiremos investigando ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/46#issuecomment-371650830)).
+  * Dado que nos han concedido subvenciones recientemente, se plantea comprar una Arduino Mega para migrar a Dédalo a una RAMPS ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/48)).
+
 ## Febrero de 2018
+
+### 27 de febrero de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_27_Blacky_and_Hija_Resurrection_print_same_calicat.jpg" alt="Calicats idénticos impresos por Blacky e Hija Resurrection"></img>
+En la reunión de hoy (13:00 a 16:00 horas y de 18:30 a 20:00 horas), hemos trabajado en lo siguiente
+* En Blacky:
+  * Se terminó de fijar el motor del nuevo extrusor ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-368879177)).
+  * Se ha realizado la prueba de imprimir el mismo G-code que en Hija Resurrection ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-368908227)) (ver imagen).
+  * Se ha impreso un Idler_holder y se ha colocado para facilitar la manipulación del Idler del nuevo extrusor ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-372038317)).
+* En Hija Resurrection:
+  * Se ha impreso el mismo G-code que en Blacky ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-368909028)) (ver imagen).
+  * Se ha impreso el Idler_holder para Blacky.
+  * Se ha investigado el origen del traqueteo detectado el día 15, sin éxito. Se da por hecho que es un problema de algún rodamiento. Hasta que compremos nuevos rodamientos, la impresora se puede considerar en servicio.
+ 
+### 22 de febrero de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_22_Blacky_with_new_extruder.jpg" alt="Nuevo extrusor de Blacky"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se ha iniciado el cambio de extrusor, para ello se ha cambiado también el carro del eje X ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-367852443)) (ver imagen).
+  * Aprovechando el cambio, también se ha sustituido el barrel, que no tenía teflón, por otro con teflón.
+  * No ha dado tiempo a terminar, solamente queda fijar correctamente el motor del extrusor y realizar pruebas de impresión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-368620247)).
+* En Hija Resurrection:
+  * Se ha sustituido la RAMPS que tenía por una nueva de BQ que había en el armario. Los pololus de esta nueva placa también son de BQ y soportan hasta microstepping 1/16, por lo que se ha actualizado el Marlin de Hija ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-367851685)).
+  * Se realizó una prueba de impresión satisfactoria ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-368622312)).
+* En Dédalo:
+  * Se han realizado pruebas más extensas con la placa Sanguinololu quemada en la sesión anterior. Tras instalarle el microprocesador antiguo, parece funcionar bien. Es un problema conocido que este microprocesador no se puede reprogramar, por lo que se propone obtener un nuevo microprocesador para dejarl a Dédalo en funcionamiento ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/46#issuecomment-367853304)).
+* Además, en la última semana hemos sabido que desde la UC3M nos han concedido subvenciones para los dos proyectos presentados por este grupo de trabajo ([enlace al documento](https://www.uc3m.es/ss/Satellite?blobcol=urldata&blobheader=application%2Fpdf&blobheadername1=Content-Disposition&blobheadername2=Cache-Control&blobheadervalue1=attachment%3B+filename%3D%22Listado_de_beneficiarios_y_subvenciones_de_la_convocatoria_de_ayudas_a_proyectos_realizados_por_las_asociaciones_y_comunidad_universitaria_de_la_Universidad_Carlos_III_en_su_convocatoria_del_curso_2017%2F2018__.pdf%22&blobheadervalue2=private&blobkey=id&blobtable=MungoBlobs&blobwhere=1371557247694&ssbinary=true)).
 
 ### 15 de febrero de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_02_15_Hija_resurrection_X_tensioner.jpg" alt="Tensor del eje X"></img>
@@ -14,7 +57,7 @@ En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se instaló el tensor del eje X ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/42#issuecomment-366448375)) (ver imagen).
   * Se detectó un sonido extraño en el movimiento del eje X, parecido a un traqueteo. Se examinaron las distintas partes móviles sin encontrar el origen de este sonido. Debe investigarse en la próxima reunión.
 * En Dédalo:
-  * Se han hecho pruebas para determinar el alcance de los problemas por la quemadura de la placa, dando como resultado que ahora mismo es imposible conectar con la impresora, o comunicarse con ella por USB. Se intentará reprogramar utilizando el cable FTDI.
+  * Se han hecho pruebas para determinar el alcance de los problemas por la quemadura de la placa, dando como resultado que ahora mismo es imposible conectar con la impresora, o comunicarse con ella por USB ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/46#issuecomment-367085245)). Se intentará reprogramar utilizando el cable FTDI.
 * En Blacky:
   * Se ha impreso la pieza principal del tensor del eje X instalado en Hija Resurrection. 
   * Posteriormente, durante la impresión de otra pieza, ha ocurrido un atasco en la impresora. Dado que no es la primera vez, se propone estudiar el origen de este problema en la próxima reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/45#issuecomment-366551855)).
