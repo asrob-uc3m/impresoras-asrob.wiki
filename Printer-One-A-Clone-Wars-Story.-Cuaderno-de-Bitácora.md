@@ -7,7 +7,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Marzo de 2018
 
-8 de marzo de 2018
+### 8 de marzo de 2018
 En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se imprimieron correctamente distintas piezas como parte de la formación de nuevos operadores.
