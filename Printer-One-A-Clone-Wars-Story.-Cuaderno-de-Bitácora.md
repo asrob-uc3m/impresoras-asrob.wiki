@@ -5,6 +5,49 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2018
 
+## Abril de 2018
+
+### 19 de abril de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_19_Working_space_rearrangement_result.jpg" alt="Resultado de la redistribución del espacio de trabajo"></img>
+En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* Ha tenido lugar la [redistribución del espacio de trabajo de ASROB](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-381196744), conforme a los resultados de la [votación](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-382427360):
+  * Se han movido las mesas y los armarios de acuerdo al [plano](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-381196744) realizado por [@GioSunrider](https://github.com/GioSunrider).
+  * Se ha desmontado y tirado el escenario verde.
+  * Se ha habilitado un puesto de test y soldadura con fuente de alimentación y osciloscopio.
+  * Se ha barrido el espacio de trabajo y se ha tirado la basura.
+  * Queda pendiente recepcionar y montar la estantería para la granja de impresoras 3D ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/50#issuecomment-383292907)).
+  * El resultado ha sido muy satisfactorio ([ver Issue](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-383286989)) (ver imagen).
+
+### 12 de abril de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_12_printer_meeting.jpg" alt="Quedada de impresoras 3D"></img>
+En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* Ha tenido lugar la [primera quedada de impresoras 3D](https://github.com/asrob-uc3m/impresoras-asrob/issues/55):
+  * Todos los miembros de ASROB estaban invitados a traer sus propias impresoras 3D para mostrarlas a los asistentes.
+  * Se consiguieron reunir 8 impresoras 3D: 4 de ASROB y 4 de distintos miembros (ver imagen).
+  * Cualquier persona interesada pudo asistir para resolver dudas sobre el mundo de la impresión 3D.
+  * Todos los participantes tuvieron la oportunidad de conocer el trabajo de los demás y compartir sus experiencias, trucos, o dudas.
+  * Hubo consenso en que es interesante hacer este tipo de actividades y se propuso hacer otra pronto.
+  * Se documentó la actividad ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/55#issuecomment-381414282)).
+* Durante la tarde, también se llevaron a cabo trabajos de medición y planificación para mejorar la distribución del espacio de trabajo de nuestra Asociación ([ver Issue](https://github.com/asrob-uc3m/actas/issues/139)).
+
+### 9 de abril de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_09_TronXY_Cable_management_and_first_Calicat.jpg" alt="Cableado y primera impresión de la TronXY"></img>
+En la reunión de hoy (11:00 a 14:00 horas), hemos trabajado en lo siguiente:
+* En la TronXY, se ha finalizado el montaje ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/57#issuecomment-379815985)):
+  * Se ha finalizado el montaje mecánico que quedó pendiente la semama pasada: correas y cadenetas.
+  * Se ha realizado el montaje electrónico, tirando los cables y realizando todas las conexiones (ver imagen).
+  * Se ha hecho la primera impresión de un Calicat (ver imagen).
+  * Se han documentado los problemas encontrados y las tareas pendientes ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/57#issuecomment-379819602)).
+
+### 5 de abril de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_05_New_Printer_arrived.jpg" alt="Comienzo del montaje de la nueva impresora"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* Se ha recibido el kit de una [nueva impresora 3D comprada](https://github.com/asrob-uc3m/impresoras-asrob/issues/51#issuecomment-375699327) a cargo de la [subvención de Modernización y mejora del parque de impresoras 3D](https://github.com/asrob-uc3m/impresoras-asrob/milestone/1):
+  * Se procedió a hacer el "unboxing": se identificaron las distintas piezas y se organizaron por tipos ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/51#issuecomment-379457443)) (ver imagen).
+  * Se inició el montaje de la impresora ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/57)).
+  * Respecto al nombre para la nueva impresora, de momento la llamamos TronXY, aunque aún es un nombre provisional.
+  * La nueva impresora nos ha sorprendido por la calidad del embalaje y el gran volumen de impresión. Se continuará su montaje y puesta a punto en próximas reuniones.
+
 ## Marzo de 2018
 
 ### 19 de marzo de 2018
