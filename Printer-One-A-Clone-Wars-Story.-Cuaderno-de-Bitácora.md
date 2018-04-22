@@ -8,7 +8,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Abril de 2018
 
 ### 19 de abril de 2018
-<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_19_Working_space_rearrangement_result.jpg" alt="Resultado de la redistribución del espacio de trabajo"></img>
+<img align="right" width="500" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_19_Working_space_rearrangement_result.jpg" alt="Resultado de la redistribución del espacio de trabajo"></img>
 En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * Ha tenido lugar la [redistribución del espacio de trabajo de ASROB](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-381196744), conforme a los resultados de la [votación](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-382427360):
   * Se han movido las mesas y los armarios de acuerdo al [plano](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-381196744) realizado por [@GioSunrider](https://github.com/GioSunrider).
@@ -17,6 +17,7 @@ En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se ha barrido el espacio de trabajo y se ha tirado la basura.
   * Queda pendiente recepcionar y montar la estantería para la granja de impresoras 3D ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/50#issuecomment-383292907)).
   * El resultado ha sido muy satisfactorio ([ver Issue](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-383286989)) (ver imagen).
+* Además, se ha actualizado el firmware de la TronXY ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/57#issuecomment-383384862)).
 
 ### 12 de abril de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_12_printer_meeting.jpg" alt="Quedada de impresoras 3D"></img>
