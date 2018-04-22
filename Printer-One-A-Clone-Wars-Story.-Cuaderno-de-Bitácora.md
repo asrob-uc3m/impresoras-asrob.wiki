@@ -11,12 +11,12 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_03_19_Hija_Resurrection_Octoprint.jpg" alt="Interfaz Octoprint desde Telegram"></img>
 En la reunión de hoy (11:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
-  * Se han realizado nuevas pruebas de impresión satisfactorias ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/47#issuecomment-374414910)).
+  * Se han realizado nuevas pruebas de impresión satisfactorias ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/47#issuecomment-374414910)), por lo que se da por finalizada la reparación del extrusor.
 * En Hija Resurrection:
   * Se han hecho las primeras pruebas con Octoprint, imprimiendo a través de la interfaz, un cilindro portafilamentos ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/49#issuecomment-374411702)).
   * También se ha creado un bot de Telegram para obtener el estado de la impresora en todo momento (ver imagen).
 * En Dédalo:
-  * Se está a la espera de recibir la nueva placa adquirida ([ver Imagen](https://github.com/asrob-uc3m/impresoras-asrob/issues/48#issuecomment-374389106)).
+  * Se está a la espera de recibir la nueva placa adquirida ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/48#issuecomment-374389106)).
 
 ### 15 de marzo de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_03_15_RaspberryPi_printed_case.jpg" alt="Carcasa impresa para RaspberryPi"></img>
