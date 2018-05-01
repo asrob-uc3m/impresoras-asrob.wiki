@@ -8,7 +8,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Abril de 2018
 
 ### 26 de abril de 2018
-<img align="right" width="500" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_26_Dedalo_with_OVM.jpg" alt="Nueva placa en Dédalo"></img>
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_26_Dedalo_with_OVM.jpg" alt="Nueva placa en Dédalo"></img>
 En la reunión de hoy (14:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo:
   * Se ha recibido por fin la nueva placa y se ha instalado en la impresora (ver imagen).
