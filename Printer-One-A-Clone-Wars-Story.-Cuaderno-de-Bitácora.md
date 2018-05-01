@@ -7,6 +7,23 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Abril de 2018
 
+### 26 de abril de 2018
+<img align="right" width="500" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_26_Dedalo_with_OVM.jpg" alt="Nueva placa en Dédalo"></img>
+En la reunión de hoy (14:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Dédalo:
+  * Se ha recibido por fin la nueva placa y se ha instalado en la impresora (ver imagen).
+  * Se ha configurado la placa y se ha probado su correcto funcionamiento ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/48#issuecomment-384754131)).
+  * Mención especial al sistema de protección automática que tienen los drivers de la placa, nos ha llevado bastante tiempo darnos cuenta de lo que estaba pasando ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/48#issuecomment-385000949)).
+  * Asimismo, se ha conectado y probado la pantalla, satisfactoriamente ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/40#issuecomment-384712611)).
+  * Se ha detectado que es urgente una mejor gestión del cableado de esta impresora para aumentar su fiabilidad ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/63)).
+* En Blacky:
+  * Se han vuelto a manifestar el fallo de encendido. Se ha revisado la electrónica y se ha encontrado con que un par de componentes de la MEGA se han quemado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/62#issuecomment-384990077)). Queda inoperativa hasta instalar otra placa nueva.
+* En Geonosis:
+  * La impresora TronXY ha sido bautizada como Geonosis, a la vista de los resultados de la votación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/58#issuecomment-384710826)).
+  * Se han realizado pruebas de impresión y configuración preliminar de los perfiles, detectando algunos problemas que deben resolverse en las próximas reuniones ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/61#issuecomment-384942518)).
+* En Hija Resurrection:
+  * Se ha detectado un error intermitente en el calentamiento de la cama, pendiente de realizar más pruebas la próxima reunión.
+
 ### 19 de abril de 2018
 <img align="right" width="500" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_04_19_Working_space_rearrangement_result.jpg" alt="Resultado de la redistribución del espacio de trabajo"></img>
 En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
@@ -17,6 +34,7 @@ En la reunión de hoy (16:30 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se ha barrido el espacio de trabajo y se ha tirado la basura.
   * Queda pendiente recepcionar y montar la estantería para la granja de impresoras 3D ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/50#issuecomment-383292907)).
   * El resultado ha sido muy satisfactorio ([ver Issue](https://github.com/asrob-uc3m/actas/issues/139#issuecomment-383286989)) (ver imagen).
+* En Blacky, se han detectado fallos de encendido. Parece tratarse de un fallo intermitente pues más tarde se han resuelto solos.
 * Además, se ha actualizado el firmware de la TronXY ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/57#issuecomment-383384862)).
 
 ### 12 de abril de 2018
