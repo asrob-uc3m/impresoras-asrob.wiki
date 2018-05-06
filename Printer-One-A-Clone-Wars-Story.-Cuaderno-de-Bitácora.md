@@ -5,6 +5,24 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2018
 
+## Mayo de 2018
+
+### 03 de mayo de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_03_Hija_Resurrection_repaired.jpg" alt="Hija Resurrection reparada"></img>
+En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha identificado el problema detectado en la última reunión: una soldadura de alimentación de la cama caliente se había partido.
+  * Se ha resoldado esta soldadura y se ha aprovechado para repasar la otra ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/73)).
+  * Se ha calibrado la impresora y se han realizado varias pruebas de impresión satisfactorias (ver imagen).
+* En Dédalo:
+  * Se ha iniciado el cable management, retirando en primer lugar todos los cables para adaptar su longitud y decidir la mejor posición para cada uno de ellos. El proceso ha quedado a medias, y se espera terminar en la siguiente reunión ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/63#issuecomment-386872986)).
+  * Se han comprobado las medidas de los rodamientos y poleas para sustituirlas por otros modelos más convenientes ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/69#issuecomment-386874186)).
+* En Geonosis:
+  * Se han realizado varias pruebas de impresión fallidas por Thermal Runaway del extrusor. Pendiente de revisar en próximas reuniones ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/61#issuecomment-386885856)).
+* En Blacky:
+  * Se está a la espera de recibir una nueva Arduino MEGA para volver a estar operativa ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/62)).
+* Además, se han instalado las regletas de alimentación de la futura granja de impresoras ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/64#issuecomment-386638533)).
+
 ## Abril de 2018
 
 ### 26 de abril de 2018
