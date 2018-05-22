@@ -7,6 +7,41 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Mayo de 2018
 
+### 15 de mayo de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_15_Hija_Resurrection_Power_Supply_adaptor.jpg" alt="Hija Resurrection reparada"></img>
+En la reunión de hoy (15:00 a 20:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha impreso la pieza adaptadora para la nueva fuente de alimentación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/68#issuecomment-390398250)) (ver imagen).
+  * Se han soldado los cables para conectar la nueva fuente de alimentación. Se hará en la próxima reunión.
+* En Dédalo:
+  * Se ha continuado con el cable management, finalizando con la adecuación del largo de los cables ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/63#issuecomment-391051289)).
+  * Se han impreso dos piezas para el extrusor de Geonosis ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/61#issuecomment-390398464)).
+* En Blacky:
+  * Se ha realizado un proceso exhaustivo de diagnóstico de la electrónica de la impresora ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/62#issuecomment-390399036)).
+  * Durante el proceso, se han encontrado algunos defectos en algunas conexiones y se han resuelto.
+  * Como resultado, Blacky ha sido reparada y puesta de nuevo en servicio ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/62#issuecomment-390399564)).
+* En Geonosis:
+  * Se han impreso algunas piezas de prueba, correctamente.
+* También se han renovado las fotografías de las impresoras ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/76)).
+* Por último, se terminado de configurar el router y se ha documentado la configuración ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/65#issuecomment-389257122)).
+
+### 10 de mayo de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_10_Printers_Rack.jpg" alt="Hija Resurrection reparada"></img>
+En la reunión de hoy (16:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* Se ha construido la estantería para las impresoras 3D ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/50#issuecomment-389139703)) (ver imagen).
+* En Dédalo:
+  * Se ha continuado con el cable management y se ha fijado la placa a la impresora ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/63#issuecomment-388636555)).
+  * Se ha colocado una cadeneta en el eje Y ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/66#issuecomment-388371971)).
+  * Se ha comenzado la instalación de las nuevas poleas y rodamientos recibidos ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/69#issuecomment-388374463)).
+* En Blacky:
+  * Se ha sustituido la placa MEGA por otra nueva, sin embargo algo ha salido mal y el regulador de la nueva MEGA se ha quemado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/62#issuecomment-389136431)). Queda pendiente diagnosticar el problema en la siguiente sesión.
+* En Geonosis:
+  * Se instaló el nuevo MOSFET para la cama caliente y se probó correctamente su funcionamiento ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/67#issuecomment-389137654)).
+* En Hija Resurrection:
+  * Se ha impreso una pieza correctamente.
+* Por otra parte, se han hecho pruebas con el nuevo router y parece que da buen resultado ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/65#issuecomment-388375843)).
+* Además, se ha detectado que una de las torres de ordenador que tenemos en la nave no arranca ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/75)). Queda pendiente identificar el problema.
+
 ### 03 de mayo de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_03_Hija_Resurrection_repaired.jpg" alt="Hija Resurrection reparada"></img>
 En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
