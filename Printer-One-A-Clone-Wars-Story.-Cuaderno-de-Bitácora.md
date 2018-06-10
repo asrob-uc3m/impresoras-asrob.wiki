@@ -7,6 +7,27 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Mayo de 2018
 
+### 31 de mayo de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_31_Hija_Resurrection_New_Power_Supply_mounted.jpg" alt="Nueva fuente de alimentación montada"></img>
+En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se finalizó el cableado de la nueva fuente de alimentación y se montó en la impresora([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/68#issuecomment-394164810)) (ver imagen).
+  * Se comprobó el correcto funcionamiento de la impresora con esta nueva fuente de alimentación.
+
+### 24 de mayo de 2018
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_24_Hija_Resurrection_New_Power_Supply_Connections.jpg" alt="Primeras conexiones de la nueva fuente de alimentación de Hija Resurrection"></img>
+En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se comenzó el cableado de la nueva fuente de alimentación ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/68#issuecomment-392145322)) (ver imagen).
+  * Se calibró la tensión de salida a 12,2V.
+  * Se comprobó el correcto funcionamiento de la fuente de alimentación junto con la pieza adaptadora.
+* En Dédalo:
+  * Se ha impreso una nueva pieza para el extrusor de Geonosis ([issue 61 pending]).
+* En Blacky:
+  * Se ha impreso una pieza de prueba satisfactoriamente.
+* En Geonosis:
+  * Se ha comenzado el cambio de ventiladores del extrusor ([issue 61 pending]).
+
 ### 15 de mayo de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_15_Hija_Resurrection_Power_Supply_adaptor.jpg" alt="Hija Resurrection reparada"></img>
 En la reunión de hoy (15:00 a 20:00 horas), hemos trabajado en lo siguiente:
