@@ -9,8 +9,8 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ### 11 de junio de 2018
 
-En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://user-images.githubusercontent.com/9537923/41508103-b397d2fc-722e-11e8-8814-71648b0f7a3a.jpg" alt="Nuevo ventilador de capa para Geonosis"></img>
+En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se imprimió una pieza de calibración para probar los ajustes predeterminados de Cura. La pieza se imprime correctamente a excepción de un exceso de temperatura en la parte central que hizo que algunas capas se desbordasen. Se propone añadir un ventilador de capa para evitarlo sin necesidad de relentizar la impresión.
   * Se imprimieron las piezas necesarias para montar el ventilador ([ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/53#issuecomment-396334150)).
