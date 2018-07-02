@@ -7,7 +7,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Junio de 2018
 
-### 11 de junio de 2018
+### 8 de junio de 2018
 
 <img align="right" width="300" src="https://user-images.githubusercontent.com/9537923/41508103-b397d2fc-722e-11e8-8814-71648b0f7a3a.jpg" alt="Nuevo ventilador de capa para Geonosis"></img>
 En la reunión de hoy (19:00 a 21:00 horas), hemos trabajado en lo siguiente:
