@@ -4,6 +4,23 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ***
 # 2018
+## Septiembre de 2018
+
+### 24 de Septiembre de 2018
+
+### 17 de Septiembre de 2018
+
+En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se ha desatascado, sin mucho éxito, ya que se volvió a atascar al momento.
+* En Geonosis:
+  * Se han ajustado las correas, de esta manera los motores sufrirán menos.
+
+Además, dimos la bienvenida a una nueva donación de impresora, cortesía de @JorFru. Un modelo Anet A8, que sirvió para que los nuevos integrantes aprendieran como se monta una impresora desde cero.
+
+### 10 de Septiembre de 2018
+
+En la reunión de hoy (13:00 a 14:00 horas) se ha realizado la presentación de las nuevas incorporaciones al equipo. Se les ha dado una reducida formación acerca del funcionamiento de la asociación. Ademas se han propuesto realizar para el presente curso Retos de Impresión, que consisten en traer impresas piezas para poder reparar mas rápidamente las impresoras.
 
 ## Junio de 2018
 
@@ -40,11 +57,11 @@ En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se calibró la tensión de salida a 12,2V.
   * Se comprobó el correcto funcionamiento de la fuente de alimentación junto con la pieza adaptadora.
 * En Dédalo:
-  * Se ha impreso una nueva pieza para el extrusor de Geonosis ([issue 61 pending]).
+  * Se ha impreso una nueva pieza para el extrusor de Geonosis ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/61)).
 * En Blacky:
   * Se ha impreso una pieza de prueba satisfactoriamente.
 * En Geonosis:
-  * Se ha comenzado el cambio de ventiladores del extrusor ([issue 61 pending]).
+  * Se ha comenzado el cambio de ventiladores del extrusor ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/61)).
 
 ### 15 de mayo de 2018
 <img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_05_15_Hija_Resurrection_Power_Supply_adaptor.jpg" alt="Hija Resurrection reparada"></img>
