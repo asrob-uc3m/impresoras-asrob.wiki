@@ -22,6 +22,8 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En la Anet A8:
   * Se ha realizado un cambio de Firmware.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/89)) Ademas se le ha cambiado una pieza del propio ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/92))
 
+Ademas se ha realizado una formación acerca de Slicer para los nuevos, ademas de explicado mas a fondo la utilidad de componentes de las impresoras.
+
 ### 17 de Septiembre de 2018
 
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
