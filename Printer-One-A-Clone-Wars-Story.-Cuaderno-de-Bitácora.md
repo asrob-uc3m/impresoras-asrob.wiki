@@ -11,7 +11,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Septiembre de 2018
 
 ### 24 de Septiembre de 2018
-
+<img align="right" width="300" src="https://user-images.githubusercontent.com/9537923/2018_09_24_extrusor_nuevo_hija.jpg" alt="Nuevo extrusor Hija Resurrection"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se han realizado pruebas de impresión, con conclusión de que hay que cambiar el extrusor y añadir ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/83))
