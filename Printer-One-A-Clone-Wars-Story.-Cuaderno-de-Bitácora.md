@@ -4,9 +4,23 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ***
 # 2018
+## Octubre de 2018
+### 3 de Octubre de 2018
+
+
 ## Septiembre de 2018
 
 ### 24 de Septiembre de 2018
+
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se han realizado pruebas de impresión, con conclusión de que hay que cambiar el extrusor y añadir ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/83))
+* En Hija Resurrection:
+  * Se ha comenzado el proceso de cambio de extrusor, a falta de cablear el nuevo como pendiente.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/84))
+* En Geonosis:
+  * Se han realizado pruebas de impresión, con conclusión de que hay que cambiar tanto la pieza del ventilador de capa como el propio ventilador.
+* En la Anet A8:
+  * Se ha realizado un cambio de Firmware.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/89)) Ademas se le ha cambiado una pieza del propio ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/92))
 
 ### 17 de Septiembre de 2018
 
