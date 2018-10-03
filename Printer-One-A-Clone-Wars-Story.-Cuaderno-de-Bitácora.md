@@ -32,7 +32,7 @@ En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Geonosis:
   * Se han ajustado las correas, de esta manera los motores sufrirán menos.
 
-Además, dimos la bienvenida a una nueva donación de impresora, cortesía de @JorFru. Un modelo Anet A8, que sirvió para que los nuevos integrantes aprendieran como se monta una impresora desde cero.
+Además, dimos la bienvenida a una nueva donación de impresora, cortesía de [@JorFru](https://github.com/JorFru). Un modelo Anet A8, que sirvió para que los nuevos integrantes aprendieran como se monta una impresora desde cero.
 
 ### 10 de Septiembre de 2018
 
