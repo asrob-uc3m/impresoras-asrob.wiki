@@ -4,9 +4,12 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ***
 # 2018
+
 ## Octubre de 2018
+
 ### 3 de Octubre de 2018
 
+En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 
 ## Septiembre de 2018
 
@@ -25,7 +28,7 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 Ademas se ha realizado una formación acerca de Slicer para los nuevos, ademas de explicado mas a fondo la utilidad de componentes de las impresoras.
 
 ### 17 de Septiembre de 2018
-
+<img align="right" width="300" src="https://user-images.githubusercontent.com/10605193/46417213-6f518480-c729-11e8-9dc5-4008a1f82032.jpg" alt="Nueva Impresora Anet"></img>
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se ha desatascado, sin mucho éxito, ya que se volvió a atascar al momento.
