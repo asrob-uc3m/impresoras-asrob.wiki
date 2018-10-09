@@ -7,9 +7,28 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Octubre de 2018
 
-### 3 de Octubre de 2018
+### 8 de Octubre de 2018
+* En Geonosis:
+  * Comprobado el mal funcionamiento de la placa OVM.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/95))
+* En Dedalo:
+  * Subido la corriente de los driver seguido [el tutorial encontrado en internet](http://www.dima3d.com/motores-paso-a-paso-en-impresion-3d-iii-calibracion-de-corriente/). ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/81))
+* En Hija Resurrection:
+  * Terminado de apretar el extrusor de hija y pruebas de impresión. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/84))
+  * Impresión de su propio ventilador de capa. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/84))
+* En Spicy:
+  * Colocado el MOSFET ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/96)) y se ha iniciado Calibrado la cama caliente.
 
+### 3 de Octubre de 2018
+<img align="right" height="350" src="https://user-images.githubusercontent.com/11017088/46572769-b2129700-c98b-11e8-9b85-35b4b243d3bd.png" alt="OVM Anet Quemada"></img>
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se empezó el recableado. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/84#issuecomment-427582459))
+* En Geonosis:
+  * Se instaló la OVM en Geonosis y se quemó. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/95#issuecomment-427582221))  
+* En Spicy:
+  * Se empezó la colocación del MOSFET pero no se terminó. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/96))
+ 
+Se intentó actualizar el Marlin de todas las impresoras pero el tiempo llego a su fin.
 
 ## Septiembre de 2018
 
@@ -23,12 +42,12 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Geonosis:
   * Se han realizado pruebas de impresión, con conclusión de que hay que cambiar tanto la pieza del ventilador de capa como el propio ventilador.
 * En la Anet A8:
-  * Se ha realizado un cambio de Firmware.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/89)) Ademas se le ha cambiado una pieza del propio ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/92))
+  * Se ha realizado un cambio de Firmware.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/89)). Ademas se le ha cambiado una pieza del propio ventilador de capa.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/92))
 
 Ademas se ha realizado una formación acerca de Slicer para los nuevos, ademas de explicado mas a fondo la utilidad de componentes de las impresoras.
 
 ### 17 de Septiembre de 2018
-<img align="right" height="350" src="https://user-images.githubusercontent.com/10605193/46417213-6f518480-c729-11e8-9dc5-4008a1f82032.jpg" alt="Nueva Impresora Anet"></img>
+<img align="right" height="300" src="https://user-images.githubusercontent.com/10605193/46417213-6f518480-c729-11e8-9dc5-4008a1f82032.jpg" alt="Nueva Impresora Anet"></img>
 En la reunión de hoy (13:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
   * Se ha desatascado, sin mucho éxito, ya que se volvió a atascar al momento.
