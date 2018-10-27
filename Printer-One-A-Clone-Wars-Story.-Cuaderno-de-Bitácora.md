@@ -18,7 +18,7 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se termino su calibracion
 * Se colococaron las primeras RPi en la granja.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/98))
 * Se crimparon a medida los cables de Ethernet que daran conexion a la granja.
- 
+* [@GioSunrider](https://github.com/GioSunrider) realizo el diseño de los engranajes para la OSHWDem 2018.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/109))
 
 ### 16 de Octubre de 2018
 <img align="right" width="300" src="https://user-images.githubusercontent.com/6171234/47047000-bf533100-d196-11e8-9ba6-eecb4386ea5f.jpg" alt="Carcasa RPi"></img>
