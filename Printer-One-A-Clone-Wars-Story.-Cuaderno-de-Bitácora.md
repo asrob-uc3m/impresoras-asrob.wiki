@@ -11,24 +11,25 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 <img align="right" width="300" src="https://user-images.githubusercontent.com/6171234/47604648-bd8e3680-d9fc-11e8-8c02-055fe36841c4.jpg" alt="Extrusor geonosis desmontado"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Geonosis:
-  * Se desmonto su extrusor para analizarlo.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/107)
+  * Se desmonto su extrusor para analizarlo.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/107))
 * En Hija Resurrection:
-  * Se imprimieron los soportes para los motores de Geonosis.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/90)
+  * Se imprimieron los soportes para los motores de Geonosis.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/90))
 * En Spicy:
   * Se termino su calibracion
-* Se colococaron las primeras RPi en la granja.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+* Se colococaron las primeras RPi en la granja.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/98))
+* Se crimparon a medida los cables de Ethernet que daran conexion a la granja.
  
 
 ### 16 de Octubre de 2018
 <img align="right" width="300" src="https://user-images.githubusercontent.com/6171234/47047000-bf533100-d196-11e8-9ba6-eecb4386ea5f.jpg" alt="Carcasa RPi"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Geonosis:
-  * Se coloco el cristal de impresión, donado y cortado por @GioSunrider.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/86)
+  * Se coloco el cristal de impresión, donado y cortado por [@GioSunrider](https://github.com/GioSunrider).([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/86))
 * En Hija Resurrection:
-  * Se hicieron pruebas de impresion dando como resultado la carcasa para una de las Rasphberry Pi que se colocaran en la granja.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/84)
+  * Se hicieron pruebas de impresion dando como resultado la carcasa para una de las Rasphberry Pi que se colocaran en la granja.([Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/84))
 * En Spicy:
   * Se inicio su calibrado.
-* Se comenzó la Actualización general a Marlin 1.1.9.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/84)
+* Se comenzó la Actualización general a Marlin 1.1.9.([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/84))
 
 ### 8 de Octubre de 2018
 <img align="right" height="250" src="https://user-images.githubusercontent.com/6171234/46904798-31ebb480-ceea-11e8-84db-1f9a049cc548.jpg" alt="Nuevo Extrusor Hija"></img>
