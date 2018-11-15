@@ -5,6 +5,14 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2018
 
+## Noviembre de 2018
+
+### 15 de Noviembre de 2018
+
+### 8 de Noviembre de 2018
+
+### 1 de Noviembre de 2018
+
 ## Octubre de 2018
 
 ### 24 de Octubre de 2018
