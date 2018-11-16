@@ -8,14 +8,16 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Noviembre de 2018
 
 ### 15 de Noviembre de 2018
+<img align="right" width="300" src="https://user-images.githubusercontent.com/9537923/48646752-0a58a200-e9ea-11e8-9e8b-69d6cf2ee39d.png" alt="Piezas ballesta"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
-* Se discutió que proyectos se iban a llevar a cabo durante este año y que subvenciones se van a pedir
-* En Geonosis: Recableado y colocación de placa
-* En Hija: Impresión del nuevo carro de Geonosis fallida
-* En Blacky: Piezas para ballesta
+* En Geonosis: 
+  * Recableado y colocación de placa
+* En Hija: 
+  * Se comenzó la impresión del nuevo carro de Geonosis pero no se pudo acabar
+* En Blacky: 
+  *  Se imprimieron varias piezas para la ballesta ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/112))
 * Configuración de Octoprint: webcams
-
-WIP: Enlazar issues y añadir fotos
+* Se continuó la discusión sobre que proyectos se iban a llevar a cabo durante este año y que subvenciones se van a pedir
 
 ### 7 de Noviembre de 2018
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
@@ -28,7 +30,7 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection:
   * Se ajustaron los cables de la parte posterior. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/79))
-* Se conectaron las Raspberry Pi al router y a la alimentación (regletas)
+* Se conectaron las Raspberry Pi de la granja de impresoras al router y a la alimentación (regletas)
 
 ### 24 de Octubre de 2018
 <img align="right" width="300" src="https://user-images.githubusercontent.com/6171234/47604648-bd8e3680-d9fc-11e8-8c02-055fe36841c4.jpg" alt="Extrusor geonosis desmontado"></img>
