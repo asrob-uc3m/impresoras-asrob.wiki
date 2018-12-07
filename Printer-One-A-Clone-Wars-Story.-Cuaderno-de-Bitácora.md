@@ -11,12 +11,12 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 <img align="right" height="250" src="https://user-images.githubusercontent.com/10605193/49646755-65494c00-fa20-11e8-8f9a-876a83f3c18e.jpg" alt="Extrusor geonosis vuelto a montar"></img>
 En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dedalo:
-  * Se comenzó la alineación del eje Y.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/116)
+  * Se comenzó la alineación del eje Y. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/116)
 * En Hija Resurrection y en Blacky:
-  * Se imprimieron las partes necesarias para el cambio de extrusor de Blacky.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/113)
+  * Se imprimieron las partes necesarias para el cambio de extrusor de Blacky. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/113)
 * En Geonosis:
-  * Se continuo la colocación del nuevo extrusor.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
-* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos cámaras. Cambien se continuo la configuración de las IP's.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+  * Se continuo la colocación del nuevo extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
+* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos cámaras. Cambien se continuo la configuración de las IP's. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
 
 ## Noviembre de 2018
 
@@ -24,11 +24,11 @@ En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
 <img align="right" width="300" src="https://user-images.githubusercontent.com/6171234/49309772-a1d6ee00-f4dc-11e8-9114-35f770b8c6ee.jpg" alt="Muelles dedalo"></img>
 En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Geonosis:
-  * Se comenzó la colocación del nuevo extrusor.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
+  * Se comenzó la colocación del nuevo extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
 * En Dedalo:
-  * Se realizo el cambio de los rodamientos del eje Y.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/69)
-  * Se realizo un cambio de los muelles de la cama.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/116)
-* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos camaras. Tambien se comenzo la configuracion de las IP's y los respectivos bots.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+  * Se realizo el cambio de los rodamientos del eje Y. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/69)
+  * Se realizo un cambio de los muelles de la cama. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/116)
+* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos camaras. Tambien se comenzo la configuracion de las IP's y los respectivos bots. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
 
 ### 20 de Noviembre de 2018
 
@@ -44,7 +44,7 @@ En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection: 
   * Se comenzó la impresión del nuevo carro de Geonosis pero no se pudo acabar
 * En Blacky: 
-  *  Se imprimieron varias piezas para la ballesta ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/112))
+  *  Se imprimieron varias piezas para la ballesta. ([Ver Issue](https://github.com/asrob-uc3m/impresoras-asrob/issues/112))
 * Configuración de Octoprint: webcams
 * Se continuó la discusión sobre que proyectos se iban a llevar a cabo durante este año y que subvenciones se van a pedir
 
