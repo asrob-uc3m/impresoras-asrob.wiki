@@ -3,11 +3,35 @@ En esta página documentaremos de forma cronológica todo lo que vayamos haciend
 Las intervenciones que se realicen fuera de dicho contexto también se documentarán aquí siguiendo el mismo orden, y se las etiquetará con el texto [intervención]
 
 ***
+# 2019
+
+## Enero 2019
+
 # 2018
 
 ## Diciembre de 2018
 
-## 5 de Diciembre de 2018
+### 19 de Diciembre de 2018
+<img align="right" height="250" src="https://user-images.githubusercontent.com/10605193/50282775-2ec5f500-0454-11e9-89c0-1ceca703f82f.jpg" alt="Extrusor Blacky"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se termino el cambio de extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/119)
+* En Geonosis:
+  * Se flasheo el Marlin 1.1.9, pero estaba mal configurado, al ir a iniciarlo se rompio el conector de la placa OVM20 Anet y quedo inutilizable. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/95)
+* Configuración de Octoprint: webcams. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+
+### 13 de Diciembre de 2018
+<img align="right" height="250" src="https://user-images.githubusercontent.com/10605193/50283138-4a7dcb00-0455-11e9-8481-6ff1f28c3448.jpg" alt="Extrusor geonosis"></img>
+En la reunión de hoy (15:00 a 18:00 horas), hemos trabajado en lo siguiente:
+* En Spicy:
+  * Se cambio el bloque y el nozzle por fugas. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/120)
+* En Blacky:
+  * Se comenzo el cambio de extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/119)
+* En Geonosis:
+  * Se terminó la colocación del nuevo extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
+* Configuración de Octoprint: webcams. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+
+### 5 de Diciembre de 2018
 <img align="right" height="250" src="https://user-images.githubusercontent.com/10605193/49646755-65494c00-fa20-11e8-8f9a-876a83f3c18e.jpg" alt="Extrusor geonosis vuelto a montar"></img>
 En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dedalo:
@@ -16,7 +40,7 @@ En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
   * Se imprimieron las partes necesarias para el cambio de extrusor de Blacky. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/113)
 * En Geonosis:
   * Se continuo la colocación del nuevo extrusor. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/114)
-* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos cámaras. Cambien se continuo la configuración de las IP's. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
+* Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos cámaras. También se continuo la configuración de las IP's. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
 
 ## Noviembre de 2018
 
