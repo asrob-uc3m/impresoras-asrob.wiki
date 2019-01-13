@@ -70,10 +70,14 @@ En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente:
 * Configuración de Octoprint: webcams, ya que esta habiendo problemas para configurar dos camaras. Tambien se comenzo la configuracion de las IP's y los respectivos bots. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/98)
 
 ### 20 de Noviembre de 2018
-
+<img align="right" width="300" src="https://raw.githubusercontent.com/wiki/asrob-uc3m/impresoras-asrob/files/images/2018_11_20_onix_owl_by_hija.jpg" alt="Búho en filamento Onix"></img>
 En la reunión de hoy (18:30 a 21:00 horas), hemos trabajado en lo siguiente
-
-* Se realizo una reunión general para la realización de los proyectos a presentar en la convocatoria de subvenciones de este año venidero.
+* Se recibió el material correspondiente al pedido de filamentos [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/102#issuecomment-439715239).
+* En Hija Resurrection:
+  * Se imprimió un búho para probar el nuevo filamento Onix (ver imagen).
+* En Geonosis:
+  * Se preparó el firmware para actualizar a Marlin 1.1.9 pero no se pudo realizar por problemas en el bootloader [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/95#issuecomment-440414586).
+* Se realizó una reunión general para la realización de los proyectos a presentar en la convocatoria de subvenciones de este año venidero.
 
 ### 15 de Noviembre de 2018
 <img align="right" height="250" src="https://user-images.githubusercontent.com/9537923/48646752-0a58a200-e9ea-11e8-9e8b-69d6cf2ee39d.png" alt="Piezas ballesta"></img>
