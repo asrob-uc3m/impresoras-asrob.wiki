@@ -7,6 +7,21 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Enero 2019
 
+### 10 de Enero de 2019
+<img align="right" width="450" src="https://user-images.githubusercontent.com/6171234/51053828-17090900-15db-11e9-86d6-f9ac4e6a68d1.png" alt="Correa Dedalo esquematico"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+  * Se colocaron unos unos muelles nuevos en la cama. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/117)
+  * Se instalo el ventilador nuevo de capa, ya que el anterior se había partido. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/119)
+* En Dedalo:
+  * Se instalo una pieza para que la correa quedara alineada tal y como se precia en el dibujo. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/115)
+* En Spicy:
+  * Se coloco el tensor del Eje Y. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/123)
+* En Hija Resurrection:
+  * Impresión del nuevo ventilador de capa. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/119)
+  * Primera impresion en PETG. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/124)
+* Recepcion de la donacion de un chasis para Anet A8. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/122)
+
 # 2018
 
 ## Diciembre de 2018
