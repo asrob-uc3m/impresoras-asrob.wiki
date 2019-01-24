@@ -7,6 +7,16 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Enero 2019
 
+### 24 de Enero de 2019
+Se cancela la reunión debido a la falta de iluminación al llegar a las 18:00 h. a la Nave.
+
+### 18 de Enero de 2019
+<img align="right" width="300" src="https://user-images.githubusercontent.com/44849400/51410211-34eae680-1b64-11e9-9a75-900304863f5e.jpeg" alt="Muelle nuevo Hija"></img>
+En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection:
+  * Se ha sustituido los muelles de la cama caliente.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/118)
+* Se ha enseñado a los nuevos miembros a redactar y documentar en GitHub.
+
 ### 10 de Enero de 2019
 <img align="right" width="450" src="https://user-images.githubusercontent.com/6171234/51053828-17090900-15db-11e9-86d6-f9ac4e6a68d1.png" alt="Correa Dedalo esquematico"></img>
 En la reunión de hoy (18:00 a 21:00 horas), hemos trabajado en lo siguiente:
