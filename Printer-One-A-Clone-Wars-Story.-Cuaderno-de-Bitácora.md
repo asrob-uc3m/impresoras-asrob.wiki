@@ -9,7 +9,7 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ### 30 de Enero de 2019
 <img align="right" width="300" src="https://user-images.githubusercontent.com/10605193/51986425-810d2380-24a0-11e9-9648-0f4d045e6a6d.jpg" alt="LCD Geonosis"></img>
-En la reunión de hoy (11:00 a 13:00 horas), hemos trabajado en lo siguiente:
+En la reunión de hoy (11:00 a 15:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
    * Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/121)
 * En Dédalo: 
