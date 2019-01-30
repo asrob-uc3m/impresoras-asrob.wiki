@@ -10,14 +10,13 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ### 30 de Enero de 2019
 En la reunión de hoy (11:00 a 13:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
-   Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. 👍 
+   Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. Issue cerrada. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/121)
 
 * En Dédalo: 
-   Se han hecho pruebas de impresión para ajustar y perfeccionar el perfil. Antes de hacerlo se ha calibrado la cama. A mitad de impresión nos hemos dado cuenta de que el ventilador de capa no estaba funcionando, estaba desenchufado. Al enchufarlo nos dimos cuenta de que este no estaba bien orientado hacia la capa y poco después dio un error de thermal runaway.:bug:
+   Se han hecho pruebas de impresión para ajustar y perfeccionar el perfil. Antes de hacerlo se ha calibrado la cama. A mitad de impresión nos hemos dado cuenta de que el ventilador de capa no estaba funcionando, estaba desenchufado. Al enchufarlo nos dimos cuenta de que este no estaba bien orientado hacia la capa y poco después dio un error de thermal runaway.:bug: [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/125)
 
 * En Geonosis:
-   Se ha actualizado el firmware de la placa. Después se ha procedido a la conexión de la placa y nos hemos dado cuenta de que la pantalla solamente se muestra en azul. :bug:
-
+   Se ha actualizado el firmware de la placa. Se está configurando Marlin. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/95)
 
 
 
