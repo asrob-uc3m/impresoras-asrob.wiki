@@ -7,6 +7,20 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Enero 2019
 
+### 30 de Enero de 2019
+En la reunión de hoy (11:00 a 13:00 horas), hemos trabajado en lo siguiente:
+* En Blacky:
+   Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. 👍 
+
+* En Dédalo: 
+   Se han hecho pruebas de impresión para ajustar y perfeccionar el perfil. Antes de hacerlo se ha calibrado la cama. A mitad de impresión nos hemos dado cuenta de que el ventilador de capa no estaba funcionando, estaba desenchufado. Al enchufarlo nos dimos cuenta de que este no estaba bien orientado hacia la capa y poco después dio un error de thermal runaway.:bug:
+
+* En Geonosis:
+   Se ha actualizado el firmware de la placa. Después se ha procedido a la conexión de la placa y nos hemos dado cuenta de que la pantalla solamente se muestra en azul. :bug:
+
+
+
+
 ### 24 de Enero de 2019
 Se cancela la reunión debido a la falta de iluminación al llegar a las 18:00 h. a la Nave.
 
