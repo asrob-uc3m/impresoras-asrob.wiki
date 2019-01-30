@@ -8,17 +8,14 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ## Enero 2019
 
 ### 30 de Enero de 2019
+<img align="right" width="300" src="https://user-images.githubusercontent.com/10605193/51986425-810d2380-24a0-11e9-9648-0f4d045e6a6d.jpg" alt="LCD Geonosis"></img>
 En la reunión de hoy (11:00 a 13:00 horas), hemos trabajado en lo siguiente:
 * En Blacky:
-   Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. Issue cerrada. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/121)
-
+   * Se ha actualizado los ficheros de configuración de Blacky, subiendo los archivos .stl correspondientes a piezas del extrusor y el LCD. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/121)
 * En Dédalo: 
-   Se han hecho pruebas de impresión para ajustar y perfeccionar el perfil. Antes de hacerlo se ha calibrado la cama. A mitad de impresión nos hemos dado cuenta de que el ventilador de capa no estaba funcionando, estaba desenchufado. Al enchufarlo nos dimos cuenta de que este no estaba bien orientado hacia la capa y poco después dio un error de thermal runaway.:bug: [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/125)
-
+   * Se han hecho pruebas de impresión para ajustar y perfeccionar el perfil. Antes de hacerlo se ha calibrado la cama. A mitad de impresión nos hemos dado cuenta de que el ventilador de capa no estaba funcionando, estaba desenchufado. Al enchufarlo nos dimos cuenta de que este no estaba bien orientado hacia la capa y poco después dio un error de thermal runaway. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/125)
 * En Geonosis:
-   Se ha actualizado el firmware de la placa. Se está configurando Marlin. [(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/95)
-
-
+   * Se ha instalado la placa despues de la reparacion, ademas cargado el firmware Marlin, con diversos problemas con el LCD.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/95)
 
 ### 24 de Enero de 2019
 Se cancela la reunión debido a la falta de iluminación al llegar a las 18:00 h. a la Nave.
