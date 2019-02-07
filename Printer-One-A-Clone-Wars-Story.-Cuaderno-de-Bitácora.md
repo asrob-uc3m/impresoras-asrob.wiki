@@ -5,6 +5,21 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 ***
 # 2019
 
+## Febrero 2019
+
+### 7 de Febrero de 2019
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Hija Resurrection y Blacky:
+   * Se ha encontrado piezas utilizables para la instalación de cadenas portacables.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/79)
+* En Spicy:
+   * Se ha engrasado las varillas.
+   * Se ha cambiado el ventilador de capa.
+   * Se ha encontrado piezas utilizables para instalar el tensor en eje X.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/123)
+   * Se ha encontrado piezas utilizables para la instalación de cadenas portacables.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/99)
+* Se han avanzado diversas issues y se ha comenzado con los guiones de los vídeos para la formación de operadores.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/126)[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/127)[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/128)
+
+
+
 ## Enero 2019
 
 ### 30 de Enero de 2019
