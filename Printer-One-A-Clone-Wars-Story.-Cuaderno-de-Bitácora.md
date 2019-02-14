@@ -13,13 +13,15 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Dédalo:
    * Se ha comenzado a trabajar en el recableado de la impresora. Hoy se ha ajustado las longitudes de los cables de X y Y (cortar y soldar). Los cables de Z y Extrusor están por terminar. Dédalo queda no utilizable hasta que se acabe el recableado.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/63)
-   * Se ha impreso un soporte para la LCD. La pantalla ha sido fijada a la impresora.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/129)
+   * Se ha impreso un soporte para la LCD. La pantalla ha sido fijada a la impresora. Issue cerrada.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/129)
 * En Hija Resurrection:
    * Utilizada para imprimir el soporte de la LCD de Dédalo.
 * En Spicy:
-   * Utilizada para imprimir el tensor en X. Se ha elegido imprimir la misma pieza que lleva Hija.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/123)
+   * Utilizada para imprimir el tensor en X que irá en Blacky. Se ha elegido imprimir la misma pieza que lleva Hija.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/123)
 * En Geonosis:
    * Ha vuelto a reventar el regulador de tensión.
+* En Blacky:
+   * Se ha impreso el que será su tensor en X.
 
 ### 7 de Febrero de 2019
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
