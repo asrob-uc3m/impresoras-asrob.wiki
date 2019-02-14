@@ -7,6 +7,19 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Febrero 2019
 
+### 14 de Febrero de 2019
+<img align="right" width="300" src="https://user-images.githubusercontent.com/10605193/51986425-810d2380-24a0-11e9-9648-0f4d045e6a6d.jpg" alt="LCD Geonosis"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Dédalo:
+   * Se ha comenzado a trabajar en el recableado de la impresora. Hoy se ha ajustado las longitudes de los cables de X y Y (cortar y soldar). Los cables de Z y Extrusor están por terminar. Dédalo queda no utilizable hasta que se acabe el recableado.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/63)
+   * Se ha impreso un soporte para la LCD. Aún queda por determinar cómo se va a fijar la pantalla.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/129)
+* En Hija Resurrection:
+   * Utilizada para imprimir el soporte de la LCD de Dédalo.
+* En Spicy:
+   * Utilizada para imprimir el tensor en X. Se ha elegido imprimir la misma pieza que lleva Hija.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/123)
+* En Geonosis:
+   * Ha vuelto a reventar el regulador de tensión.
+
 ### 7 de Febrero de 2019
 En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
 * En Hija Resurrection y Blacky:
