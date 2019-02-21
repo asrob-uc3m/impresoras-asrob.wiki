@@ -7,6 +7,22 @@ Las intervenciones que se realicen fuera de dicho contexto también se documenta
 
 ## Febrero 2019
 
+### 21 de Febrero de 2019
+<img align="right" width="200" src="https://user-images.githubusercontent.com/10605193/53192629-3ef28000-360f-11e9-98a9-9666730c43bf.jpg" alt="ReCableado"></img>
+En la reunión de hoy (17:00 a 21:00 horas), hemos trabajado en lo siguiente:
+* En Dédalo:
+   * Finalizada la recolocación de cableado. Issue cerrada.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/63)
+   * Se ha impreso mediante Hija una pieza para el ventilador de capa de Dédalo.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/125)
+* En Hija Resurrection:
+   * Utilizada para imprimir pieza para reponer la sujeción de la barra Z derecha de Blacky, y una pieza para el ventilador de capa de Dédalo.
+* En Spicy:
+   * Utilizada para imprimir el soporte para la LCD de Blacky.
+   * Abierta issue para mejoras de Spicy.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/137)
+* En Blacky:
+   * Se ha impreso una pieza para sustituir el tope de la barra Z derecha.
+   * Se ha sustituido el tensor de X.[(Ver Issue)](https://github.com/asrob-uc3m/impresoras-asrob/issues/136)
+   * Se ha cambiado el soporte de la LCD.
+
 ### 14 de Febrero de 2019
 <img align="right" width="200" src="https://user-images.githubusercontent.com/44849400/52813869-07c62100-309b-11e9-9588-e3606ec98851.jpg" alt="ReCableado"></img>
 <img align="right" width="250" src="https://user-images.githubusercontent.com/44849400/52814541-b61e9600-309c-11e9-9bbf-9761ff160233.jpg" alt="LCD_fijada"></img>
